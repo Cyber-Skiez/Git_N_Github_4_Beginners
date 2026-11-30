@@ -6,3 +6,4 @@ if __name__=="__main__":
     print("Subtraction:", subtract_nums(5,2))
     print("Multiplication:", multiply_nums(3,4))
     print("Power:", power_nums(2,3))
+    
